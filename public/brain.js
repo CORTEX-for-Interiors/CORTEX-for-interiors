@@ -34,7 +34,8 @@
   var branches = {
     '': [['Identity', 'Projects', 'Content'], ['Voice', 'Services', 'Approach'], ['Site photos', 'Voice notes', 'Finished rooms'],
       ['Weekly posts', 'Story kits', 'Reels'], ['Light and colour', 'Site mess cleared', 'Design untouched'],
-      ['Share the work', 'Plan call', 'Weekly drops'], ['Essential', 'Studio', 'Signature'], ['One project', 'Free Project Map', 'Reply in a day']],
+      ['Share the work', 'Plan call', 'Weekly drops'], ['From day one', 'Coming next', 'Later'], ['Marketing hire', 'Spreadsheets', 'WhatsApp threads'],
+      ['Essential', 'Studio', 'Signature'], ['One project', 'Free Project Map', 'Reply in a day']],
     '/services': [['Your brain', 'Real photos', 'Three plans'], ['Intake call', 'Photo archive', 'Capture kit'], ['Essential', 'Studio', 'Signature'],
       ['Google profile', 'Extra Reels', 'Your website'], ['Two rewrite rounds', 'Your yes first', 'Room as built'], ['One project', 'Free Project Map', 'Reply in a day']],
     '/how-it-works': [['Brain first', 'Planned month', 'Your approval'], ['Intake call', 'Weekly drops', 'Seven-point review'],
