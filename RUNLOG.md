@@ -233,3 +233,12 @@
 - 2026-10-27 22:03 · site-build · local build · dist/ · PASS (local; launch blockers listed), 0 errors, 0 launch blockers, 0 warnings
 - 2026-10-27 22:26 · site-build · local build · dist/ · PASS (local; launch blockers listed), 0 errors, 0 launch blockers, 0 warnings
 - 2026-10-27 22:30 · site-build · local build · dist/ · PASS (local; launch blockers listed), 0 errors, 0 launch blockers, 0 warnings
+- 2026-12-01 21:48 · site-build · deploy build · dist/ · PASS (deploy), 0 errors, 0 launch blockers, 0 warnings
+- 2026-12-01 21:48 · site-build · local build · dist/ · PASS (local; launch blockers listed), 0 errors, 0 launch blockers, 0 warnings
+- 2026-12-01 21:48 · site-build · deploy build · dist/ · PASS (deploy), 0 errors, 0 launch blockers, 0 warnings
+- 2026-12-01 21:48 · site-build · local build · dist/ · PASS (local; launch blockers listed), 0 errors, 0 launch blockers, 0 warnings
+- 2026-12-01 21:48 · site-build · local build · dist/ · PASS (local; launch blockers listed), 0 errors, 0 launch blockers, 0 warnings
+- 2026-12-01 21:48 · site-build · local build · dist/ · PASS (local; launch blockers listed), 0 errors, 0 launch blockers, 0 warnings
+- 2026-12-01 21:48 · site-build · local build · dist/ · PASS (local; launch blockers listed), 0 errors, 0 launch blockers, 0 warnings
+- 2026-12-01 21:49 · router · port · homepage pass onto origin/main (branch homepage-ops, ed6ae79) · title + kicker blend and moved dashboard lines per Rishi 12-01, cache lamplight-21, sculpture layer left out
+- 2026-12-01 21:49 · router · deploy gate · fresh-clone CF_PAGES_BRANCH=main build PASS (deploy), build --deploy PASS, node 16/16, pytest 23/23, preview desktop + 375 px both themes, 0 console errors · not pushed (deploy = Rishi's hand)
